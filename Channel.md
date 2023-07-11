@@ -1,4 +1,4 @@
-This represents a message in Revolution.
+This represents a channel in Revolution.
 
 |Properties|Methods|
 |-|-|
