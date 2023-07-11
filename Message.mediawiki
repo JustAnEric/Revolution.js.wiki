@@ -1,5 +1,9 @@
 This represents a message in Revolution.
 
+|Properties|Methods|
+|-|-|
+|<ul><li>content</li><li>sent_by</li><li>channel</li></ul>|<li>reply</li>|
+
 ## Properties
 ### .content
 The content of the message.
