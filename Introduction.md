@@ -1,0 +1,1 @@
+Welcome! This guide will teach you how to make a Revolution bot and learn about many topics.
