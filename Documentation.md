@@ -1,4 +1,4 @@
 # Classes
-[[Channel]]
-[[Message]]
-[[Server]]
+* [[Channel]]
+* [[Message]]
+* [[Server]]
